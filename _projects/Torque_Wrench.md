@@ -48,6 +48,18 @@ The design also considered:
 
 The baseline wrench was modeled as a cantilever beam clamped at the drive, with the load applied at the end of the handle. The load acts sideways across the width h, so the beam bends about the axis through its thickness b.
 
+<img src="{{ '/assets/images/deformation.png' | relative_url }}" alt="Granta chart 3" width="700">
+<p><em>Overall deformation</em></p>
+
+<img src="{{ '/assets/images/stressbig.png' | relative_url }}" alt="Granta chart 4" width="700">
+<p><em>Overall Stress Distribution</em></p>
+
+<img src="{{ '/assets/images/stresssmall.png' | relative_url }}" alt="Granta chart 4" width="700">
+<p><em>Zoomed in Stress concentration</em></p>
+
+Deflection of the load point: .4667in
+Max Normal Stress: 96156 psi
+
 **Baseline inputs (M42 steel)**
 
 | Input | Value |
