@@ -101,7 +101,7 @@ These match the sample results given in the assignment, which verifies the scrip
 # 2 My Design
 ## 2.1 Results
 1. Image(s) of CAD model. Must show all key dimensions.
-<img src="{{ '/assets/images/fusion.png' | relative_url }}" alt="Granta chart 3" width="700">
+<img src="{{ '/assets/images/fusion1.png' | relative_url }}" alt="Granta chart 3" width="700">
 <p><em>Design in the Fusion portal.</em></p>
 
 <img src="{{ '/assets/images/drawing.png' | relative_url }}" alt="Granta chart 4" width="700">
