@@ -3,7 +3,7 @@ layout: project
 title: "Torque Wrench Design"
 description: "Design and FEM analysis of a 600 in-lbf, 3/8 in drive horizontally indicating torque wrench (MAE 3270, Fall 2026)"
 technologies: [Ansys, Granta, Fusion]
-image:
+image: /assets/images/genimage.jpg
 ---
 
 
