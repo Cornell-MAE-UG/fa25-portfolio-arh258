@@ -45,6 +45,52 @@ The design also considered:
 # 1 The Baseline Design
 ## 1.1 Results
 1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
+
+# 1 The Baseline Design
+## 1.1 Results
+1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
+
+The baseline wrench was modeled as a cantilever beam clamped at the drive, with the load applied at the end of the handle. The load acts sideways across the width h, so the beam bends about the axis through its thickness b.
+
+**Baseline inputs (M42 steel)**
+
+| Input | Value |
+| --- | --- |
+| Rated torque, T | 600 in-lbf |
+| Length from drive to load point, L | 16 in |
+| Width (in bending direction), h | 0.45 in |
+| Thickness, b | 0.50 in |
+| Young's modulus, E | 32 × 10⁶ psi |
+
+**Equations**
+
+- Load at the handle: P = T / L = 600 / 16 = 37.5 lbf
+- Area moment of inertia: I = b h³ / 12 = (0.50)(0.45)³ / 12 = 3.797 × 10⁻³ in⁴
+- Maximum normal stress (at the drive, where the bending moment is largest): σ<sub>max</sub> = T (h/2) / I
+- Load point deflection: δ = P L³ / (3 E I)
+
+**Results**
+
+| Result | Value |
+| --- | --- |
+| Maximum normal stress | **35.56 ksi**, at the top and bottom surfaces of the handle at the drive |
+| Load point deflection | **0.421 in** (fails the 1 in requirement) |
+
+Script I used
+MATLAB output:
+
+```
+Stress and deflection analysis
+load point deflection = 0.421 in  (fails this criterion)
+max normal stress = 35.56 ksi
+
+Safety factor results
+safety factor for strength = 10.4
+safety factor for crack growth = 1.06  (fails this criterion)
+safety factor for fatigue = 4.22
+```
+
+These match the sample results given in the assignment, which verifies the script.
 2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
 ## 1.2 Results
