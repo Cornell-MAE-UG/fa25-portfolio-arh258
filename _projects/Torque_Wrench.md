@@ -152,9 +152,27 @@ To be conservative, I used the low end of Granta's range for strength, toughness
 Manufacturing cost would increase overall as a tradeoff from the baseline. This material selection and CAD design meets objectives.
 
 3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
+
+
 4. Contour plot of maximum normal stress from FEM
+
+
 5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
+
+
 6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
+6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
+
+| Item | Value |
+| --- | --- |
+| Weight | **0.645 lb** (10.32 oz, from the Fusion model) |
+| Material cost | **$7.48** (0.645 lb × $11.60/lb; Granta price range $10.8–12.4/lb gives $6.97–8.00) |
+| Recyclability | **Recyclable** (Granta) |
+| Machinability | **Poor compared to steel**: Granta lists a machining speed of only 38.2 sfm, so machining is slow and tooling wear is high, which raises manufacturing cost |
+| Corrosion resistance | **Good**: passes Granta's fresh water durability rating, so no plating or coating is needed |
+
+The design is about 38% lighter than the 1.04 lb baseline, but its raw material costs slightly more ($7.48 vs. $6.26). Titanium's main drawback is machinability: machining time, not raw material, would dominate the real part cost.
+
 
 ## 2.2 Reflection
 1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
