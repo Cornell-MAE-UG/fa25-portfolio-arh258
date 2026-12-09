@@ -44,21 +44,9 @@ The design also considered:
 
 # 1 The Baseline Design
 ## 1.1 Results
-**1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
+**1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.**
 
 The baseline wrench was modeled as a cantilever beam clamped at the drive, with the load applied at the end of the handle. The load acts sideways across the width h, so the beam bends about the axis through its thickness b.
-
-<img src="{{ '/assets/images/deformation.png' | relative_url }}" alt="Granta chart 3" width="700">
-<p><em>Overall deformation</em></p>
-
-<img src="{{ '/assets/images/stressbig.png' | relative_url }}" alt="Granta chart 4" width="700">
-<p><em>Overall Stress Distribution</em></p>
-
-<img src="{{ '/assets/images/stresssmall.png' | relative_url }}" alt="Granta chart 4" width="700">
-<p><em>Zoomed in Stress concentration</em></p>
-
-Deflection of the load point: .4667in
-Max Normal Stress: 96156 psi
 
 **Baseline inputs (M42 steel)**
 
@@ -102,12 +90,25 @@ safety factor for fatigue = 4.22
 
 These match the sample results given in the assignment, which verifies the script.
 
-**2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
+**2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.**
+
+<img src="{{ '/assets/images/deformation.png' | relative_url }}" alt="Granta chart 3" width="700">
+<p><em>Overall deformation</em></p>
+
+<img src="{{ '/assets/images/stressbig.png' | relative_url }}" alt="Granta chart 4" width="700">
+<p><em>Overall Stress Distribution</em></p>
+
+<img src="{{ '/assets/images/stresssmall.png' | relative_url }}" alt="Granta chart 4" width="700">
+<p><em>Zoomed in Stress concentration</em></p>
+
+Deflection of the load point: .4667in
+Max Normal Stress: 96156 psi
 
 ## 1.2 Questions
-**1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?
-**2. How do the FEM and hand calculated displacements compare? If they differ, why?
-
+**1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
+The FEM maximum normal stress is 96.2 ksi, about 2.7 times the hand calculation of 35.56 ksi. The difference comes from the fact that the FEM peak is at the sharp corner where the drive meets the handle (see the zoomed stress plot). Beam theory ignores this corner. It assumes a perfectly clamped beam with stress varying smoothly through the depth, so it predicts only the nominal bending stress. In practice, there is a sharp corner that must transfer the load, which creates a stress concentration. In theory the stress at a perfectly sharp corner is unbounded, so the FEM peak keeps increasing as the mesh is refined, and it should be read as a local stress concentration rather than the true nominal stress. Away from the corner, along the top and bottom surfaces of the handle, the FEM stress is close to the hand calculation, because the handle behaves like a long, slender beam (L/h ≈ 36) where beam theory is accurate. In a real design, a fillet at the drive-handle junction would reduce this concentration.
+**2. How do the FEM and hand calculated displacements compare? If they differ, why?**
+The FEM load point deflection is 0.467 in, about 11% higher than the hand calculation of 0.421 in. The hand calculation assumes the handle is perfectly clamped at the drive center, so the beam starts bending only from that point clamped point. In the FEM, only the upper 0.4 in of the drive is fixed. The unclamped 0.1 in of the drive twists under the 600 in-lbf torque, and the drive-handle connection deforms locally, which adds to the load point deformation.
 # 2 My Design
 ## 2.1 Results
 **1. Image(s) of CAD model. Must show all key dimensions.
