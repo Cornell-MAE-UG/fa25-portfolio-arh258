@@ -101,22 +101,29 @@ These match the sample results given in the assignment, which verifies the scrip
 # 2 My Design
 ## 2.1 Results
 1. Image(s) of CAD model. Must show all key dimensions.
+
+
+
 2. Describe material used and its relevant mechanical properties.
 The material I decided to use is Ti-6Al-4V, so that my design would meet requirements. The baseline steel material was not a good selection for two main reasons: it did not have a high enoug deflection, and it's crack growth safety factor is too low. You could improve the deflection by thinning out the beam, but that decreases the crack growth safety factor. Thus, this material is not the right choice for the goals. 
 
 First, we used Level 2 Granta to find a suitable family for the project requirements and objectives. I plotted fatigue strength against Young's modulus (Figure 1) and fracture toughness against Young's modulus (Figure 2), each with a slope-1 selection line.
 
-![Figure 1: Level 2, fatigue strength vs. Young's modulus](/assets/images/matspic.png)
+<img src="{{ '/assets/images/matspic.png' | relative_url }}" alt="Granta chart 1" width="700">
+<p><em>Figure 1: Level 2, fatigue strength vs. Young's modulus, with slope-1 line.</em></p>
 
-![Figure 2: Level 2, fracture toughness vs. Young's modulus](/assets/images/mats2.png)
+<img src="{{ '/assets/images/mats2.png' | relative_url }}" alt="Granta chart 2" width="700">
+<p><em>Figure 2: Level 2, fracture toughness vs. Young's modulus, with slope-1 line.</em></p>
 
 Titanium alloys sit above the line on both charts. They are strong in fatigue relative to their stiffness, and tough relative to their stiffness. Some polymers and foams also sit above the fatigue line, but I excluded them because they are far too weak to carry the load in a reasonably sized handle. Steels sit near or below the lines because their high stiffness limits deflection. I am also relatively familiar with titanium alloys due to my work over this past summer.
 
 I then used Level 3 combined with the project requirements to isolate a specific material to use for my design. 
 
-![Figure 3: Level 3, fatigue strength vs. Young's modulus, materials passing all limits](/assets/images/tit2.png)
+<img src="{{ '/assets/images/tit2.png' | relative_url }}" alt="Granta chart 3" width="700">
+<p><em>Figure 3: Level 3, fatigue strength vs. Young's modulus, materials passing all limits in color.</em></p>
 
-![Figure 4: Level 3, fracture toughness vs. Young's modulus, materials passing all limits](/assets/images/tit.png)
+<img src="{{ '/assets/images/tit.png' | relative_url }}" alt="Granta chart 4" width="700">
+<p><em>Figure 4: Level 3, fracture toughness vs. Young's modulus, materials passing all limits in color.</em></p>
 
 
 Among the titanium alloys that passed, I selected Ti-6Al-4V, annealed. It is the most widely used titanium alloy, and the least expensive of the high-strength grades. Its fracture toughness is several times that of the baseline M42, which solves the baseline's crack growth failure, and its modulus is about half that of steel, which roughly doubles the deflection for the same stress. 
