@@ -101,7 +101,11 @@ These match the sample results given in the assignment, which verifies the scrip
 # 2 My Design
 ## 2.1 Results
 1. Image(s) of CAD model. Must show all key dimensions.
+<img src="{{ '/assets/images/fusion.png' | relative_url }}" alt="Granta chart 3" width="700">
+<p><em>Figure 3: Level 3, fatigue strength vs. Young's modulus, materials passing all limits in color.</em></p>
 
+<img src="{{ '/assets/images/drawing.png' | relative_url }}" alt="Granta chart 4" width="700">
+<p><em>Figure 4: Level 3, fracture toughness vs. Young's modulus, materials passing all limits in color.</em></p>
 
 
 2. Describe material used and its relevant mechanical properties.
