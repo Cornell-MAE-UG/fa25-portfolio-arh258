@@ -13,7 +13,7 @@ This project is the final design project for MAE 3270 (Mechanics of Engineering 
 The process had four stages:
 
 1. **Hand calculations:** a MATLAB script based on beam theory, checked against a provided baseline design, which is used to iterate the revised design.
-2. **Material selection:** Used Granta EduPack charts to evaluate possible materials.
+2. **Material selection:** Used Granta charts to evaluate possible materials.
 3. **CAD:** a model of the improved design was built in Autodesk Fusion.
 4. **FEM:** stress and deflection analysis of both the baseline and the improved design in ANSYS Mechanical, compared against the hand calculations.
 
