@@ -161,7 +161,6 @@ Manufacturing cost would increase overall as a tradeoff from the baseline. This 
 
 
 6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
-6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
 
 | Item | Value |
 | --- | --- |
