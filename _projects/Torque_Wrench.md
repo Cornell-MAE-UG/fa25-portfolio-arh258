@@ -23,28 +23,51 @@ The process had four stages:
 
 ### Performance requirement
 
-| Requirement | Target |
-| --- | --- |
-| Handle deflection at 600 in-lbf | **≥ 1.0 in** (larger is better: more sensitivity) |
+Performance Requirement
+- Minimum handle deflection at the rated 600 in-lbf: 1.0 in
 
 ### Safety requirements
 
-| Failure mode | Required safety factor | Criterion |
-| --- | --- | --- |
-| Static strength (yield or brittle fracture) | X<sub>o</sub> ≥ 2 | Yield strength for ductile materials, ultimate strength for brittle materials |
-| Crack growth from an assumed 0.04 in (1 mm) surface crack | X<sub>K</sub> ≥ 2 | K<sub>IC</sub> / K, with K = 1.12 σ √(πa) |
-| Fatigue, 10⁵ cycles, fully reversed | X<sub>S</sub> ≥ 1.5 | Fatigue strength at 10⁵ cycles / stress amplitude |
+| Failure mode | Required safety factor |
+| --- | --- | 
+| Static strength (yield or brittle fracture) | X<sub>o</sub> ≥ 2 |
+| Crack growth from an assumed 0.04 in (1 mm) surface crack | X<sub>K</sub> ≥ 2 |
+| Fatigue, 10⁵ cycles, fully reversed | X<sub>S</sub> ≥ 1.5  |
 
 ### Economic and environmental considerations
 
-Beyond the hard requirements, the design was judged on:
+The design also considered:
 
 - **Cost:** low material cost and good machinability.
 - **Weight:** lighter is easier to handle.
 - **Sustainability:** the material should be recyclable and resistant to fresh-water corrosion.
 
-### Design freedom
+# 1 The Baseline Design
+## 1.1 Results
+1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
+2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
-Any material could be used, and the wrench did not have to be rectangular or have a uniform cross-section. The design variables were the **material**, the **cross-section dimensions** (width h in the bending plane and thickness b), and the overall **geometry**.
+## 1.2 Results
+1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?
+2. How do the FEM and hand calculated displacements compare? If they differ, why?
+
+# 2 My Design
+## 2.1 Results
+1. Image(s) of CAD model. Must show all key dimensions.
+2. Describe material used and its relevant mechanical properties.
+3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
+4. Contour plot of maximum normal stress from FEM
+5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
+6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
+
+## 2.2 Reflection
+1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
+2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
+3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information
+4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+
+
+
+
 
 
