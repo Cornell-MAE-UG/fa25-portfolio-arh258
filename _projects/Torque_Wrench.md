@@ -55,6 +55,40 @@ The design also considered:
 ## 2.1 Results
 1. Image(s) of CAD model. Must show all key dimensions.
 2. Describe material used and its relevant mechanical properties.
+The material I decided to use is Ti-6Al-4V, so that my design would meet requirements. The baseline steel material was not a good selection for two main reasons: it did not have a high enoug deflection, and it's crack growth safety factor is too low. You could improve the deflection by thinning out the beam, but that decreases the crack growth safety factor. Thus, this material is not the right choice for the goals. 
+
+First, we used Level 2 Granta to find a suitable family for the project requirements and objectives. I plotted fatigue strength against Young's modulus (Figure 1) and fracture toughness against Young's modulus (Figure 2), each with a slope-1 selection line.
+
+![Granta chart: fatigue strength vs Young's modulus](images/matspic.png)
+
+![Granta chart: fatigue strength vs Young's modulus](images/mats2.png)
+
+Titanium alloys sit above the line on both charts. They are strong in fatigue relative to their stiffness, and tough relative to their stiffness. Some polymers and foams also sit above the fatigue line, but I excluded them because they are far too weak to carry the load in a reasonably sized handle. Steels sit near or below the lines because their high stiffness limits deflection. I am also relatively familiar with titanium alloys due to my work over this past summer.
+
+I then used Level 3 combined with the project requirements to isolate a specific material to use for my design. 
+
+
+
+
+Among the titanium alloys that passed, I selected Ti-6Al-4V, annealed. It is the most widely used titanium alloy, and the least expensive of the high-strength grades. Its fracture toughness is several times that of the baseline M42, which solves the baseline's crack growth failure, and its modulus is about half that of steel, which roughly doubles the deflection for the same stress. 
+
+To be conservative, I used the low end of Granta's range for strength, toughness and fatigue, and the midpoint for the other properties.
+
+- Young's modulus: 16.65 x 10^6 psi (Granta range 16.0-17.3)
+- Shear modulus: 6.17 x 10^6 psi (range 5.8-6.53)
+- Poisson's ratio: 0.34 (range 0.31-0.37)
+- Yield strength: 114 ksi (range 114-132)
+- Fracture toughness: 76.4 ksi√in (range 76.4-97.4)
+- Fatigue strength at 10^5 cycles, R = -1: 60.2 ksi (range 60.2-78.3, from Granta's fatigue strength model at 10^5 cycles)
+- Fatigue strength at 10^7 cycles: 47.4-55.3 ksi (for reference only; the requirement is 10^5 cycles)
+- Density: 0.160 lb/in^3 (range 0.159-0.161)
+- Price: $11.60/lb (range $10.8-12.4)
+- Recyclable: yes
+- Fresh water durability: passes
+- Machinability: poor (machining speed 38.2 sfm, much slower than steel or aluminum)
+- Weldability: good
+Manufacturing cost would increase overall as a tradeoff from the baseline. This material selection and CAD design meets objectives.
+
 3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
 4. Contour plot of maximum normal stress from FEM
 5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
