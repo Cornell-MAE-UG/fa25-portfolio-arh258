@@ -44,11 +44,7 @@ The design also considered:
 
 # 1 The Baseline Design
 ## 1.1 Results
-1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
-
-# 1 The Baseline Design
-## 1.1 Results
-1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
+**1. Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
 
 The baseline wrench was modeled as a cantilever beam clamped at the drive, with the load applied at the end of the handle. The load acts sideways across the width h, so the beam bends about the axis through its thickness b.
 
@@ -94,15 +90,15 @@ safety factor for fatigue = 4.22
 
 These match the sample results given in the assignment, which verifies the script.
 
-2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
+**2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
 ## 1.2 Questions
-1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?
-2. How do the FEM and hand calculated displacements compare? If they differ, why?
+**1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?
+**2. How do the FEM and hand calculated displacements compare? If they differ, why?
 
 # 2 My Design
 ## 2.1 Results
-1. Image(s) of CAD model. Must show all key dimensions.
+**1. Image(s) of CAD model. Must show all key dimensions.
 <img src="{{ '/assets/images/fusion1.png' | relative_url }}" alt="Granta chart 3" width="700">
 <p><em>Design in the Fusion portal.</em></p>
 
@@ -110,9 +106,7 @@ These match the sample results given in the assignment, which verifies the scrip
 <p><em>Drawing with descriptive dimensions of Design.</em></p>
 
 
-2. Describe material used and its relevant mechanical properties.
-
-
+**2. Describe material used and its relevant mechanical properties.
 The material I decided to use is Ti-6Al-4V, so that my design would meet requirements. The baseline steel material was not a good selection for two main reasons: it did not have a high enoug deflection, and it's crack growth safety factor is too low. You could improve the deflection by thinning out the beam, but that decreases the crack growth safety factor. Thus, this material is not the right choice for the goals. 
 
 First, we used Level 2 Granta to find a suitable family for the project requirements and objectives. I plotted fatigue strength against Young's modulus (Figure 1) and fracture toughness against Young's modulus (Figure 2), each with a slope-1 selection line.
@@ -153,16 +147,16 @@ To be conservative, I used the low end of Granta's range for strength, toughness
 - Weldability: good
 Manufacturing cost would increase overall as a tradeoff from the baseline. This material selection and CAD design meets objectives.
 
-3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
+**3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
 
 
-4. Contour plot of maximum normal stress from FEM
+**4. Contour plot of maximum normal stress from FEM
 
 
-5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
+**5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
 
 
-6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
+**6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
 
 | Item | Value |
 | --- | --- |
@@ -176,10 +170,10 @@ The design is about 38% lighter than the 1.04 lb baseline, but its raw material 
 
 
 ## 2.2 Reflection
-1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
-2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
-3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information
-4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+**1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
+**2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
+**3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information
+**4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
 
 
 
