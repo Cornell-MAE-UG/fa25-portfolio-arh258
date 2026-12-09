@@ -93,9 +93,10 @@ safety factor for fatigue = 4.22
 ```
 
 These match the sample results given in the assignment, which verifies the script.
+
 2. Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
 
-## 1.2 Results
+## 1.2 Questions
 1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?
 2. How do the FEM and hand calculated displacements compare? If they differ, why?
 
