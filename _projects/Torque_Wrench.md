@@ -76,7 +76,8 @@ The baseline wrench was modeled as a cantilever beam clamped at the drive, with 
 | Maximum normal stress | **35.56 ksi**, at the top and bottom surfaces of the handle at the drive |
 | Load point deflection | **0.421 in** (fails the 1 in requirement) |
 
-[Download the baseline script (matlabmats.m)](/assets/files/matlabmats.m)
+[View the MATLAB hand calculation code (PDF)]({{ "/assets/code.pdf" | relative_url }})
+
 
 MATLAB output:
 
