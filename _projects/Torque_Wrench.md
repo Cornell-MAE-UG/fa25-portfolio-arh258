@@ -219,17 +219,18 @@ The design is about 38% lighter than the 1.04 lb baseline, but its raw material 
 
 ## 2.2 Reflection
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
-
+ I would add a fillet at the drive-handle corner, since the FEM showed a stress concentration there. Economically, titanium's poor machinability means machining cost would far exceed the realistic costs, so a cheaper material with a hardened steel insert would be worth comparing. For aesthetics and usability, I would consider grip comfort, a readable scale and a durable finish. I would also add aethetics as a consideration and shoot for a material that does not rust/discolor in time.
 
 **2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
+To estimate cost, I would need real manufacturing quotes, setup times and batch sizes. I would also need to know the relevant product standards and liability requirements for selling a measuring tool. I would also need to gain expertise in stress-reduction mechanisms to address the high stress region present in my current design,
 
 
 **3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information**
-
+I would read the standards directly and try and connect with specialists on my choice material for more infomation on it. I would also build and test a prototype to check my analysis against real measurements.
 
 **4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
 
-
+This project showed that a simple analysis can miss important details, like the stress concentration at the drive, and a real product has many more. Everything will keep changing over my career. I will keep learning by treating each project as a chance to gain something new and never miss an opportunity to learn from a professional. This is the only way for myself and society to achieve progress.
 
 
 
