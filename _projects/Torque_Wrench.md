@@ -111,7 +111,7 @@ The FEM maximum normal stress is 96.2 ksi, about 2.7 times the hand calculation 
 The FEM load point deflection is 0.467 in, about 11% higher than the hand calculation of 0.421 in. The hand calculation assumes the handle is perfectly clamped at the drive center, so the beam starts bending only from that point clamped point. In the FEM, only the upper 0.4 in of the drive is fixed. The unclamped 0.1 in of the drive twists under the 600 in-lbf torque, and the drive-handle connection deforms locally, which adds to the load point deformation.
 # 2 My Design
 ## 2.1 Results
-**1. Image(s) of CAD model. Must show all key dimensions.
+**1. Image(s) of CAD model. Must show all key dimensions.**
 <img src="{{ '/assets/images/fusion1.png' | relative_url }}" alt="Granta chart 3" width="700">
 <p><em>Design in the Fusion portal.</em></p>
 
@@ -119,7 +119,7 @@ The FEM load point deflection is 0.467 in, about 11% higher than the hand calcul
 <p><em>Drawing with descriptive dimensions of Design.</em></p>
 
 
-**2. Describe material used and its relevant mechanical properties.
+**2. Describe material used and its relevant mechanical properties.**
 The material I decided to use is Ti-6Al-4V, so that my design would meet requirements. The baseline steel material was not a good selection for two main reasons: it did not have a high enoug deflection, and it's crack growth safety factor is too low. You could improve the deflection by thinning out the beam, but that decreases the crack growth safety factor. Thus, this material is not the right choice for the goals. 
 
 First, we used Level 2 Granta to find a suitable family for the project requirements and objectives. I plotted fatigue strength against Young's modulus (Figure 1) and fracture toughness against Young's modulus (Figure 2), each with a slope-1 selection line.
@@ -175,14 +175,31 @@ The design meets every requirement.
 
 Manufacturing cost would increase overall as a tradeoff from the baseline. This material selection and CAD design meets objectives.
 
-**3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
+**3. Diagram communicating how loads and boundary conditions were applied to your FEM model.**
 <img src="{{ '/assets/images/bcs.png' | relative_url }}" alt="Granta chart 4" width="700">
 <p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force in X on the handle edge.
 
-**4. Contour plot of maximum normal stress from FEM
+**4. Contour plot of maximum normal stress from FEM**
 <img src="{{ '/assets/images/stressmine.png' | relative_url }}" alt="Granta chart 4" width="700"><p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force in X on the handle edge.
 
-**5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
+**5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection**
+
+<img src="{{ '/assets/images/deformationmine.png' | relative_url }}" alt="Deformation" width="700">
+<p><em>Total deformation. The load point deflects 1.178 in.</em></p>
+
+<img src="{{ '/assets/images/vonmiss.png' | relative_url }}" alt="Von Mises stress" width="700">
+<p><em>Von Mises (equivalent) stress.</em></p>
+
+| Result | FEM | Hand calculation |
+| --- | --- | --- |
+| Load point deflection | **1.178 in** | 1.077 in |
+| Maximum normal stress (anywhere) | **63.9 ksi**, at the drive–handle corner | 39.4 ksi (handle) |
+| Maximum von Mises stress | **109.3 ksi**, at the drive–handle corner | — |
+
+The FEM deflection is 9.4% higher than the hand calculation, similar to the baseline (11%). Only the upper 0.4 in of the drive is fixed, so the drive twists slightly and the handle rotates at its root, which adds deflection at the load point. The design exceeds the 1 in requirement in both the hand calculation and the FEM.
+
+Away from the drive, the normal stress along the handle matches the hand calculation of 39.4 ksi, which the safety factors are based on. The maximum normal stress and von Mises stress both occur at the sharp corner where the drive meets the handle, a stress concentration that beam theory does not capture. Because Ti-6Al-4V is ductile, the FEM strength check compares the maximum von Mises stress to the yield strength: 114 / 109.3 = 1.04. Per the course guidance, the peak FEM stress does not need to meet the safety factor, since it is a local concentration at a sharp corner. There would be future iteration to reduce this peak.
+
 
 **6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
 
@@ -198,10 +215,10 @@ The design is about 38% lighter than the 1.04 lb baseline, but its raw material 
 
 
 ## 2.2 Reflection
-**1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
-**2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
-**3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information
-**4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+**1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
+**2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
+**3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information**
+**4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
 
 
 
