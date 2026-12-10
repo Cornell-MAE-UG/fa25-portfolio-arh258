@@ -120,7 +120,7 @@ The FEM load point deflection is 0.467 in, about 11% higher than the hand calcul
 
 
 **2. Describe material used and its relevant mechanical properties.**
-The material I decided to use is Ti-6Al-4V, so that my design would meet requirements. The baseline steel material was not a good selection for two main reasons: it did not have a high enoug deflection, and it's crack growth safety factor is too low. You could improve the deflection by thinning out the beam, but that decreases the crack growth safety factor. Thus, this material is not the right choice for the goals. 
+The material I decided to use is Ti-6Al-4V, so that my design would meet requirements. The baseline steel material was not a good selection for two main reasons: it did not have a high enough deflection, and the crack growth safety factor is too low. You could improve the deflection by thinning out the beam, but that decreases the crack growth safety factor. Thus, this material is not the right choice for the goals. 
 
 First, we used Level 2 Granta to find a suitable family for the project requirements and objectives. I plotted fatigue strength against Young's modulus (Figure 1) and fracture toughness against Young's modulus (Figure 2), each with a slope-1 selection line.
 
@@ -204,7 +204,7 @@ The FEM deflection is 9.4% higher than the hand calculation, similar to the base
 Away from the drive, the normal stress along the handle matches the hand calculation of 39.4 ksi, which the safety factors are based on. The maximum normal stress and von Mises stress both occur at the sharp corner where the drive meets the handle, a stress concentration that beam theory does not capture. Because Ti-6Al-4V is ductile, the FEM strength check compares the maximum von Mises stress to the yield strength: 114 / 109.3 = 1.04. Per the course guidance, the peak FEM stress does not need to meet the safety factor, since it is a local concentration at a sharp corner. There would be future iteration to reduce this peak.
 
 
-**6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
+**6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.**
 
 | Item | Value |
 | --- | --- |
