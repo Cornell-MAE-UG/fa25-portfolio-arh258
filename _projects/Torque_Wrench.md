@@ -23,7 +23,6 @@ The process had four stages:
 
 ### Performance requirement
 
-Performance Requirement
 - Minimum handle deflection at the rated 600 in-lbf: 1.0 in
 
 ### Safety requirements
@@ -101,17 +100,24 @@ These match the sample results given in the assignment, which verifies the scrip
 <img src="{{ '/assets/images/stresssmall.png' | relative_url }}" alt="Granta chart 4" width="700">
 <p><em>Zoomed in Stress concentration</em></p>
 
-Deflection of the load point: .4667in
-Max Normal Stress: 96156 psi
+- Load point deflection: **0.467 in** (hand calculation: 0.421 in)
+- Maximum normal stress: **96.2 ksi**, at the corner where the drive meets the handle (hand calculation: 35.56 ksi)
 
 ## 1.2 Questions
 **1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?**
+
 The FEM maximum normal stress is 96.2 ksi, about 2.7 times the hand calculation of 35.56 ksi. The difference comes from the fact that the FEM peak is at the sharp corner where the drive meets the handle (see the zoomed stress plot). Beam theory ignores this corner. It assumes a perfectly clamped beam with stress varying smoothly through the depth, so it predicts only the nominal bending stress. In practice, there is a sharp corner that must transfer the load, which creates a stress concentration. In theory the stress at a perfectly sharp corner is unbounded, so the FEM peak keeps increasing as the mesh is refined, and it should be read as a local stress concentration rather than the true nominal stress. Away from the corner, along the top and bottom surfaces of the handle, the FEM stress is close to the hand calculation, because the handle behaves like a long, slender beam (L/h ≈ 36) where beam theory is accurate. In a real design, a fillet at the drive-handle junction would reduce this concentration.
+
 **2. How do the FEM and hand calculated displacements compare? If they differ, why?**
+
 The FEM load point deflection is 0.467 in, about 11% higher than the hand calculation of 0.421 in. The hand calculation assumes the handle is perfectly clamped at the drive center, so the beam starts bending only from that point clamped point. In the FEM, only the upper 0.4 in of the drive is fixed. The unclamped 0.1 in of the drive twists under the 600 in-lbf torque, and the drive-handle connection deforms locally, which adds to the load point deformation.
+
 # 2 My Design
+
 ## 2.1 Results
+
 **1. Image(s) of CAD model. Must show all key dimensions.**
+
 <img src="{{ '/assets/images/fusion1.png' | relative_url }}" alt="Granta chart 3" width="700">
 <p><em>Design in the Fusion portal.</em></p>
 
@@ -120,6 +126,7 @@ The FEM load point deflection is 0.467 in, about 11% higher than the hand calcul
 
 
 **2. Describe material used and its relevant mechanical properties.**
+
 The material I decided to use is Ti-6Al-4V, so that my design would meet requirements. The baseline steel material was not a good selection for two main reasons: it did not have a high enough deflection, and the crack growth safety factor is too low. You could improve the deflection by thinning out the beam, but that decreases the crack growth safety factor. Thus, this material is not the right choice for the goals. 
 
 First, we used Level 2 Granta to find a suitable family for the project requirements and objectives. I plotted fatigue strength against Young's modulus (Figure 1) and fracture toughness against Young's modulus (Figure 2), each with a slope-1 selection line.
@@ -158,8 +165,6 @@ To be conservative, I used the low end of Granta's range for strength, toughness
 - Fresh water durability: passes
 - Machinability: poor (machining speed 38.2 sfm, much slower than steel or aluminum)
 - Weldability: good
-
-To be conservative, I used the low end of Granta's range for strength, toughness and fatigue, and the midpoint for the other properties:
 
 **Hand calculation results (h = 0.375 in, b = 0.65 in, L = 16 in)**
 
@@ -219,13 +224,16 @@ The design is about 38% lighter than the 1.04 lb baseline, but its raw material 
 
 ## 2.2 Reflection
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
+
  I would add a fillet at the drive-handle corner, since the FEM showed a stress concentration there. Economically, titanium's poor machinability means machining cost would far exceed the realistic costs, so a cheaper material with a hardened steel insert would be worth comparing. For aesthetics and usability, I would consider grip comfort, a readable scale and a durable finish. I would also add aethetics as a consideration and shoot for a material that does not rust/discolor in time.
 
 **2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
+
 To estimate cost, I would need real manufacturing quotes, setup times and batch sizes. I would also need to know the relevant product standards and liability requirements for selling a measuring tool. I would also need to gain expertise in stress-reduction mechanisms to address the high stress region present in my current design,
 
 
 **3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information**
+
 I would read the standards directly and try and connect with specialists on my choice material for more infomation on it. I would also build and test a prototype to check my analysis against real measurements.
 
 **4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
