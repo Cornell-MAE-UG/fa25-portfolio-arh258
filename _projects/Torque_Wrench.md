@@ -176,11 +176,14 @@ The design meets every requirement.
 Manufacturing cost would increase overall as a tradeoff from the baseline. This material selection and CAD design meets objectives.
 
 **3. Diagram communicating how loads and boundary conditions were applied to your FEM model.**
-<img src="{{ '/assets/images/bcs.png' | relative_url }}" alt="b" width="700">
-<p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force in X on the handle edge.
+
+<img src="{{ '/assets/images/bcs.png' | relative_url }}" alt="Loads and boundary conditions" width="700">
+<p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force applied sideways across the handle width at the end face.</em></p>
 
 **4. Contour plot of maximum normal stress from FEM**
-<img src="{{ '/assets/images/stressmine.png' | relative_url }}" alt="Granta chart 4" width="700"><p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force in X on the handle edge.
+
+<img src="{{ '/assets/images/stressmine.png' | relative_url }}" alt="Normal stress contour" width="700">
+<p><em>Normal stress along the handle. The maximum of 63.9 ksi occurs at the corner where the drive meets the handle.</em></p>
 
 **5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection**
 
@@ -216,8 +219,14 @@ The design is about 38% lighter than the 1.04 lb baseline, but its raw material 
 
 ## 2.2 Reflection
 **1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?**
+
+
 **2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?**
+
+
 **3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information**
+
+
 **4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?**
 
 
