@@ -176,7 +176,7 @@ The design meets every requirement.
 Manufacturing cost would increase overall as a tradeoff from the baseline. This material selection and CAD design meets objectives.
 
 **3. Diagram communicating how loads and boundary conditions were applied to your FEM model.**
-<img src="{{ '/assets/images/bcs.png' | relative_url }}" alt="Granta chart 4" width="700">
+<img src="{{ '/assets/images/bcs.png' | relative_url }}" alt="b" width="700">
 <p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force in X on the handle edge.
 
 **4. Contour plot of maximum normal stress from FEM**
