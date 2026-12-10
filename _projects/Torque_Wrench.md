@@ -183,7 +183,7 @@ Manufacturing cost would increase overall as a tradeoff from the baseline. This 
 **3. Diagram communicating how loads and boundary conditions were applied to your FEM model.**
 
 <img src="{{ '/assets/images/bcs.png' | relative_url }}" alt="Loads and boundary conditions" width="700">
-<p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force applied sideways across the handle width at the end face.</em></p>
+<p><em>Loads and boundary conditions. (B) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (A) 37.5 lbf force applied sideways across the handle width at the end face.</em></p>
 
 **4. Contour plot of maximum normal stress from FEM**
 
