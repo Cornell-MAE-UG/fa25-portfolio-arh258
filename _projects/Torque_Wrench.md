@@ -158,16 +158,31 @@ To be conservative, I used the low end of Granta's range for strength, toughness
 - Fresh water durability: passes
 - Machinability: poor (machining speed 38.2 sfm, much slower than steel or aluminum)
 - Weldability: good
+
+To be conservative, I used the low end of Granta's range for strength, toughness and fatigue, and the midpoint for the other properties:
+
+**Hand calculation results (h = 0.375 in, b = 0.65 in, L = 16 in)**
+
+| Result | Value | Requirement |
+| --- | --- | --- |
+| Load point deflection | 1.077 in | ≥ 1.0 in |
+| Maximum normal stress | 39.38 ksi | — |
+| Strength safety factor | 2.89 | ≥ 2 |
+| Crack growth safety factor | 4.89 | ≥ 2 |
+| Fatigue safety factor | 1.53 | ≥ 1.5 |
+
+The design meets every requirement.
+
 Manufacturing cost would increase overall as a tradeoff from the baseline. This material selection and CAD design meets objectives.
 
 **3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
-
+<img src="{{ '/assets/images/bcs.png' | relative_url }}" alt="Granta chart 4" width="700">
+<p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force in X on the handle edge.
 
 **4. Contour plot of maximum normal stress from FEM
-
+<img src="{{ '/assets/images/stressmine.png' | relative_url }}" alt="Granta chart 4" width="700"><p><em>Loads and boundary conditions. (A) Zero displacement in X, Y and Z on the top 0.4 in of the drive. (B) 37.5 lbf force in X on the handle edge.
 
 **5. Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
-
 
 **6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
 
